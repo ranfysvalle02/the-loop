@@ -192,3 +192,107 @@ Run it.
 [^kuhn]: Kuhn, T. S. (1962). *The Structure of Scientific Revolutions*. University of Chicago Press.
 
 [^harari]: Harari, Y. N. (2015). *Sapiens: A Brief History of Humankind*. Harper.
+
+----
+
+# OUTPUT of `demo.py`
+
+```
+=================================================
+ ENVIRONMENT: THE UNIVERSE OF OPPORTUNITY
+ The Hidden Truth (Reality) = 0.85
+==================================================
+
+--- Iteration 1 ---
+  [The Manifester] Belief (0.80) >= threshold (0.2).
+  [The Manifester] -> Action taken. Running the experiment...
+  [The Manifester] -> Met Reality: 0.96 | Surprise: +0.16
+  [The Manifester] -> Sharper Belief: 0.88
+
+  [The Cynic] Belief (0.10) < threshold (0.2).
+  [The Cynic] -> Prediction: 'Impossible.' Action skipped. Loop terminated.
+  [The Cynic] -> No data collected. Belief stagnates at: 0.10
+
+--- Iteration 2 ---
+  [The Manifester] Belief (0.88) >= threshold (0.2).
+  [The Manifester] -> Action taken. Running the experiment...
+  [The Manifester] -> Met Reality: 0.81 | Surprise: -0.07
+  [The Manifester] -> Sharper Belief: 0.85
+
+  [The Cynic] Belief (0.10) < threshold (0.2).
+  [The Cynic] -> Prediction: 'Impossible.' Action skipped. Loop terminated.
+  [The Cynic] -> No data collected. Belief stagnates at: 0.10
+
+--- Iteration 3 ---
+  [The Manifester] Belief (0.85) >= threshold (0.2).
+  [The Manifester] -> Action taken. Running the experiment...
+  [The Manifester] -> Met Reality: 0.95 | Surprise: +0.11
+  [The Manifester] -> Sharper Belief: 0.90
+
+  [The Cynic] Belief (0.10) < threshold (0.2).
+  [The Cynic] -> Prediction: 'Impossible.' Action skipped. Loop terminated.
+  [The Cynic] -> No data collected. Belief stagnates at: 0.10
+
+--- Iteration 4 ---
+  [The Manifester] Belief (0.90) >= threshold (0.2).
+  [The Manifester] -> Action taken. Running the experiment...
+  [The Manifester] -> Met Reality: 0.89 | Surprise: -0.00
+  [The Manifester] -> Sharper Belief: 0.90
+
+  [The Cynic] Belief (0.10) < threshold (0.2).
+  [The Cynic] -> Prediction: 'Impossible.' Action skipped. Loop terminated.
+  [The Cynic] -> No data collected. Belief stagnates at: 0.10
+
+=== FINAL MODELS FOR THE UNIVERSE OF OPPORTUNITY ===
+The Manifester final belief: 0.90 (Error: 0.05)
+The Cynic final belief: 0.10 (Error: 0.75)
+
+==================================================
+ ENVIRONMENT: THE HARSH REALITY
+ The Hidden Truth (Reality) = 0.10
+==================================================
+
+--- Iteration 1 ---
+  [The Manifester] Belief (0.80) >= threshold (0.2).
+  [The Manifester] -> Action taken. Running the experiment...
+  [The Manifester] -> Met Reality: 0.15 | Surprise: -0.65
+  [The Manifester] -> Sharper Belief: 0.48
+
+  [The Cynic] Belief (0.10) < threshold (0.2).
+  [The Cynic] -> Prediction: 'Impossible.' Action skipped. Loop terminated.
+  [The Cynic] -> No data collected. Belief stagnates at: 0.10
+
+--- Iteration 2 ---
+  [The Manifester] Belief (0.48) >= threshold (0.2).
+  [The Manifester] -> Action taken. Running the experiment...
+  [The Manifester] -> Met Reality: 0.19 | Surprise: -0.28
+  [The Manifester] -> Sharper Belief: 0.33
+
+  [The Cynic] Belief (0.10) < threshold (0.2).
+  [The Cynic] -> Prediction: 'Impossible.' Action skipped. Loop terminated.
+  [The Cynic] -> No data collected. Belief stagnates at: 0.10
+
+--- Iteration 3 ---
+  [The Manifester] Belief (0.33) >= threshold (0.2).
+  [The Manifester] -> Action taken. Running the experiment...
+  [The Manifester] -> Met Reality: 0.08 | Surprise: -0.26
+  [The Manifester] -> Sharper Belief: 0.21
+
+  [The Cynic] Belief (0.10) < threshold (0.2).
+  [The Cynic] -> Prediction: 'Impossible.' Action skipped. Loop terminated.
+  [The Cynic] -> No data collected. Belief stagnates at: 0.10
+
+--- Iteration 4 ---
+  [The Manifester] Belief (0.21) >= threshold (0.2).
+  [The Manifester] -> Action taken. Running the experiment...
+  [The Manifester] -> Met Reality: 0.16 | Surprise: -0.04
+  [The Manifester] -> Sharper Belief: 0.19
+
+  [The Cynic] Belief (0.10) < threshold (0.2).
+  [The Cynic] -> Prediction: 'Impossible.' Action skipped. Loop terminated.
+  [The Cynic] -> No data collected. Belief stagnates at: 0.10
+
+=== FINAL MODELS FOR THE HARSH REALITY ===
+The Manifester final belief: 0.19 (Error: 0.09)
+The Cynic final belief: 0.10 (Error: 0.00)
+```
